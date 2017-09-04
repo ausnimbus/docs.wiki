@@ -1,8 +1,8 @@
-# Overview
+# AusNimbus Architecture
 
 AusNimbus is a layered system designed to expose underlying Docker-formatted container image and Kubernetes concepts as accurately as possible, with a focus on easy composition of applications by a developer. For example, push code, automatically deploy Ruby application and connect MySQL database.
 
-## AusNimbus Architecture
+## Overview
 
 The Docker service provides the abstraction for packaging and creating Linux-based, lightweight container images. Kubernetes provides the cluster management and orchestrates containers on multiple hosts.
 

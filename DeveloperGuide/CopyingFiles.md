@@ -1,4 +1,4 @@
-Overview
+Copying Files
 ========
 
 You can use the CLI to copy local files to or from a remote directory in a container. This is a useful tool for copying database archives to and from your pods for backup and restore purposes. It can also be used to copy source code changes into a running pod for development debugging, when the running pod supports hot reload of source files.
@@ -29,7 +29,7 @@ Use `oc rsync` to copy database archives from an existing database container to 
 
 > **Note**
 >
-> MySQL is used in the example below. Replace `mysql|MYSQL` with `pgsql|PGSQL` or `mongodb|MONGODB`. 
+> MySQL is used in the example below. Replace `mysql|MYSQL` with `pgsql|PGSQL` or `mongodb|MONGODB`.
 
 1.  Back up the existing database from a running database pod:
 

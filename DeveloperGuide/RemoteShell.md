@@ -1,4 +1,4 @@
-Overview
+Remote Shell
 ========
 
 The `oc rsh` command allows you to locally access and manage tools that are on the system. The secure shell (SSH) is the underlying technology and industry standard that provides a secure connection to the application. Access to applications with the shell environment is protected and restricted with Security-Enhanced Linux (SELinux) policies.

@@ -1,4 +1,4 @@
-Overview
+External Services
 ========
 
 Many AusNimbus applications use external resources, such as external databases, or an external SaaS endpoint. These external resources can be modeled as native AusNimbus services, so that applications can work with them as they would any other internal service.

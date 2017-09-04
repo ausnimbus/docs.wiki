@@ -1,4 +1,4 @@
-Using Secrets
+Secrets
 =============
 
 This topic discusses important properties of secrets and provides an overview on how developers can use them.

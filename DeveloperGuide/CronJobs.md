@@ -1,4 +1,4 @@
-Overview
+Cron Jobs
 ========
 
 A *cron job* builds on a regular job by allowing you to specifically schedule how the job should be run. Cron jobs are part of the [Kubernetes](http://kubernetes.io/docs/user-guide/cron-jobs) API, which can be managed with `oc` commands like other object types.

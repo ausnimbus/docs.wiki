@@ -1,4 +1,4 @@
-Setting and Unsetting Environment Variables
+Environment Variables
 ===========================================
 
 AusNimbus provides the `oc set env` command to set or unset environment variables for objects that have a pod template, such as replication controllers or deployment configurations. It can also list environment variables in pods or any object that has a pod template. This command can also be used on `BuildConfig` objects.

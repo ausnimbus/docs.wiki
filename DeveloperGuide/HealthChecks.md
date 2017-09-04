@@ -1,4 +1,4 @@
-Overview
+Health Checks
 ========
 
 In software systems, components can become unhealthy due to transient issues (such as temporary connectivity loss), configuration errors, or problems with external dependencies. AusNimbus applications have a number of options to detect and handle unhealthy containers.

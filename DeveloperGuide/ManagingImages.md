@@ -1,4 +1,4 @@
-Overview
+Managing Images
 ========
 
 An image stream comprises any number of container images identified by tags. It presents a single virtual view of related images, similar to a Docker image repository.

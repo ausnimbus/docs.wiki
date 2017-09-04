@@ -1,4 +1,4 @@
-Overview
+Config Maps
 ========
 
 Many applications require configuration using some combination of configuration files, command line arguments, and environment variables. These configuration artifacts should be decoupled from image content in order to keep containerized applications portable.
